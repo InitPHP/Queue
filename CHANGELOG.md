@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-11-29
+
 ### Added
 
 - `Contracts\OwnershipAwareIdempotencyStore` (extends `IdempotencyStore`, optional,
@@ -20,6 +22,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   delivery in `attempts()`.
 - `RedisTransport` has a new optional last constructor argument `$startedSuffix`
   (default `:started`).
+
+### Changed
+
+- CI now also runs the test suite on PHP 8.6 (8.2, 8.3, 8.4, 8.5 and 8.6).
 
 ### Fixed
 
@@ -68,10 +74,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   `docs/Idempotent-Consumption.md` (Upgrading from 2.3) for rolling deploys. A
   handler that outlives `retryAfter` (PDO) or your Redis reaper's delay while its
   worker is alive looks like a dead one and its second delivery is counted.
-
-### Changed
-
-- CI now also runs the test suite on PHP 8.6 (8.2, 8.3, 8.4, 8.5 and 8.6).
 
 ## [2.3.0] - 2026-11-25
 
